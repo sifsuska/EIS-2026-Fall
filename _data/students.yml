@@ -134,7 +134,15 @@ students:
     photo: KhairiBayhaqi.png
     nim: "12550312672"
 
-  - nama: Dedy Mulyono
+  - name: Dedy Mulyono
     github: 12550312669-a11y
     photo: dedymulyoo.png
     nim: "12550312669"
+
+  - name: Salma Aulia Putri
+    github: salmaauliaputri
+    photo: salmaauliaputri.png
+    nim: "12550324903"
+
+
+
