@@ -27,3 +27,7 @@ students:
   #   photo: aisyahputri.png
   #   nim: "1215001001"
   #   note: Class representative
+
+  - name: Bad Size Student
+    github: badstudent
+    photo: badstudent.png
