@@ -21,24 +21,31 @@ lecturer:
     # photo: lecturer.png
     photo: jazman_2008_256x256.png
     role: Lecturer / Dosen Pengampu
-
 students:
   # Example (copy this block for your own entry, keep the two-space indent
   # under "- name:" — but do NOT add another "students:" line):
+ 
+  - name: Yoga Pangestu Winardi
+    github: YogaPangestuWinardi
+    photo: YogaPangestuWinardi.png
+    nim: "12550312388"
+    
   - name: Revy Indah Agustin
     github: revyindahagustin
     photo: revyindahagustin.png
     nim: "12550322928"
   
-  # - name: Aisyah Putri
-  #   github: aisyahputri
-  #   photo: aisyahputri.png
-  #   nim: "1215001001"
-  #   note: Class representative
+  - name: Aisyah Putri
+    github: aisyahputri
+    photo: aisyahputri.png
+    nim: "1215001001"
+    note: Class representative
+  
   - name: Sutriana Fajria
     github: sutrianafajria
     photo: sutrianafajria.png
     nim: "12550322538"
+    
   - name: Marsela Nur Zahrani Adma
     github: marselanurzahraniadma
     photo: marselanurzahraniadma.png
@@ -48,8 +55,119 @@ students:
     github: AN-NISA-ASSYFA
     photo: AN-NISA-ASSYFA.png
     nim: "12550321696"
+    
+  - name: Tya Hasva
+    github: TyaHasva
+    photo: tyahasva.png
+    nim: "12550324947"
 
   - name: Naurah Zahwa Istiqoomah
     github: NaurahZahwaIstiqoomah
     photo: NaurahZahwaIstiqoomah.png
     nim: "12550323032"
+
+  - name: Amelya Putri
+    github: 12550322544-stack
+    photo: 12550322544-stack.png
+    nim: "12550322544"
+    
+  - name: Iqbal Nofaldy Yusuf
+    github: IqbalNofaldyYusuf
+    photo: IqbalNofaldyYusuf.png
+    nim: "12550312366"
+
+  - name: Varel Fadhillah
+    github: VarelFadhillah
+    photo: VarelFadhillah.png
+    nim: "12550312713"
+    
+  - name: Bagus Ahlik
+    github: bagusahlik
+    photo: bagusahlik.png
+    nim: "12550312347"
+
+  - name: Jack Axel Alana Dolok Saribu
+    github: jackaxelalanadoloksaribu
+    photo: jackaxelalanadoloksaribu.png
+    nim: "12550312352"
+
+  - name: Adwa Rafhi Zikri
+    github: adwarafhizikri2312
+    photo: adwarafhizikri2312.png
+    nim: "12550312510"
+
+  - name: Awwal Rahmadillah Putra
+    github: awwalrahmadillahputra
+    photo: awwalrahmadillahputra.png
+    nim: "12550314970"
+
+  - name: Rayhan Athallah Saputra
+    github: rayhanathallahsaputra
+    photo: rayhanathallahsaputra.png
+    nim: "12550312664"
+
+  - name: Violyn Dama Chiskania
+    github: ViolynDamaChiskania
+    photo: ViolynDamaChiskania.png
+    nim: "12550321113"
+
+  - name: Ilham Ramadhan
+    github: Ilham-Ramadhan-SIF
+    photo: Ilham-Ramadhan-SIF.png
+    nim: "12550312779"
+
+  - name: Naufal El Fawwaz
+    github: 12550312603-collab
+    photo: 12550312603-collab.png
+    nim: "12550312603"
+
+  - name: Hafis Datul Jannah
+    github: 12550312302-wq
+    photo: 12550312302-wq.png
+    nim: "12550312302"
+
+  - name: Khairi Bayhaqi
+    github: KhairiBayhaqi
+    photo: KhairiBayhaqi.png
+    nim: "12550312672"
+
+  - name: Dedy Mulyono
+    github: 12550312669-a11y
+    photo: dedymulyoo.png
+    nim: "12550312669"
+
+  - name: Aisyah Amelia Putri
+    github: aisyahameliaputri
+    photo: aisyahameliaputri.png
+    nim: "12550322781"
+
+  - name: Gita Alfiana Yuswanda
+    github: gitaalfiana
+    photo: gitaalfiana.png
+    nim: "12550322792"
+
+  - name: Abdiel Maulana Zulfan
+    github: AbdielMaulanaZulfan
+    photo: AbdielMaulanaZulfan.png
+    nim: "12550314959"
+
+  - name: Candra Pratama
+    github: candrapratama-sif
+    photo: candrapratama.png
+    nim: "12550312569"
+
+  - name: Taufiqurrahman Adz-Zikri
+    github: TaufiqurrahmanAdzZikri
+    photo: TaufiqurrahmanAdz-Zikri.png
+    nim: "12550312592"
+
+  - name: Raja Ajitu Arda
+    github: RajaAjituarda
+    photo: rajajitu.png
+    nim: "12550312400"
+
+  - name: Muhammad Fatih Fadlil Hanif
+    github: MuhammadFatihFadlilHanif
+    photo: MuhammadFatihFadlilHanif.png.png
+    nim: "12550315303"
+
