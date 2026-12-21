@@ -1,0 +1,32 @@
+# Feature Pitch: Smart QR Attendance for UIN Suska Riau
+
+**Author:** Marsela Nur Zahrani Adma
+**Class:** 3F
+**NIM:** 12550324967
+
+## 1. Summary
+This proposal introduces a Smart QR Attendance system for UIN Suska Riau to replace manual paper attendance.
+
+## 2. The Problem
+Currently, lecturers waste 10-15 minutes in every class for manual attendance. Paper sheets are often lost, damaged, or signed by other students for absent friends (titip absen).
+
+## 3. The Proposed Feature
+Lecturers will show a unique QR code on the projector. Students scan it using the campus app within 5 minutes. The system automatically records the name, NIM, time, and class.
+
+## 4. User Story
+As a student, I want to scan a QR code to mark my attendance, so I do not need to wait for a paper sheet.
+
+As a lecturer, I want to see a real-time attendance list, so I can start the class faster.
+
+## 5. Main Requirements
+- **Functional:** Generate a new QR code for every meeting, with a 5-minute expiry time.
+- **Functional:** Students can only scan if they are inside the classroom location (GPS check).
+- **Non-Functional:** The system must handle 100 students scanning at the same time without crashing.
+
+## 6. Benefits
+- Saves class time.
+- Prevents fake attendance.
+- Lecturers can download the attendance report directly as Excel.
+
+## 7. Risks
+If the campus Wi-Fi is down, students cannot scan. Solution: Provide an offline mode with a 6-digit backup code from the lecturer.
