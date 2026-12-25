@@ -1,0 +1,34 @@
+# Feature Pitch: Automated Stock Alert for Bengkel G10
+Author: Violyn Dama Chiskania
+Student ID: 12550321113
+
+
+## 1. Problem Statement
+Based on our team’s experience developing the Bengkel G10 system, we found a big problem with sparepart management. Technicians often realized that important spareparts like engine oil or brake pads were out of stock only after a customer booking was already made. This caused delays, customer complaints, and lost revenue for the workshop.
+
+Currently, staff must manually check the sparepart table every day to see low stock. This process is inefficient and often forgotten.
+
+## 2. Proposed Feature
+We propose an Automated Stock Alert System that sends a notification to the admin when the stock of any sparepart is below the minimum threshold.
+
+Key Requirements:
+1. Automatic Check: The system will use an Event called ev_check_stock to run every day at 08:00 AM
+2. Low Stock Detection: Use the Function fn_status_stok() to check if current_stock < min_stock
+3. Admin Notification: Show an alert on the dashboard and send a summary via email to the admin account owner_g10
+4. Use Existing View: Display the list using the existing view v_stok_menipis
+
+## 3. Technical Approach
+We will use 2 database features we already built:
+1. Event: ev_check_stock will run daily to scan the sparepart table
+2. View: v_stok_menipis will show all spareparts with low stock
+3. Trigger: When new booking is made, a trigger will reduce the stock automatically so the alert is always accurate
+
+No new tables are needed. We only use existing tables: sparepart, booking_detail.
+
+## 4. Expected Benefits
+1. Prevent Delays: The workshop can order spareparts before they run out
+2. Better Customer Service: Technicians can complete service on time without waiting for parts
+3. Reduce Manual Work: Admin does not need to check stock manually every day
+
+## 5. Conclusion
+This feature solves a real problem we faced during the Bengkel G10 project. It is simple to implement because it uses existing database objects like Event, Function, and View. This will make Bengkel G10 more professional and efficient.

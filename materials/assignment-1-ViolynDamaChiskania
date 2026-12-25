@@ -1,0 +1,29 @@
+# EIS - Assignment 1 - Jargon Decoder
+Name: Violyn Dama Chiskania
+NIM: 1255032113
+Class: Information Systems - 3rd Semester
+
+## 1. API
+API is a bridge that lets two applications talk to each other.
+It is like a waiter in a restaurant. The customer tells the waiter what they want, and the waiter brings the food from the kitchen.
+Example: In E-Surat, API connects the website to the database to show the letter status.
+
+## 2. Database
+Database is a place to store a lot of data in an organized way.
+It is like a big library. Instead of books, it stores data, so we can find it fast.
+Example: In E-Surat, the database stores all student letters and user data.
+
+## 3. Server
+Server is a powerful computer that stores websites and data, and gives it when we ask.
+It is like a warehouse that keeps all the goods and sends them when there is an order.
+Example: When we open E-Surat website, the server sends the website to our laptop.
+
+## 4. User Interface (UI)
+User Interface is the part of the app that the user sees and clicks.
+It is like the dashboard of a car. It shows buttons and information so the driver can control the car.
+Example: The login page and buttons in E-Surat are part of the UI.
+
+## 5. Cybersecurity
+Cybersecurity is how we protect data from hackers and viruses.
+It is like a lock on the house door. It keeps strangers out.
+Example: In E-Surat, we use a password and login to protect the letters from other people.
